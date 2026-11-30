@@ -1,0 +1,36 @@
+#lesson3
+
+read name
+#reads a word from the terminal
+echo "$name is the name"
+#prints the name to the terminal
+
+echo "enter name: \n"
+#\n is an escape sequence that prints a newline
+
+read name1 name2 name3
+#the command reads 3 words (fields) from the terminal input standard input
+
+#now print all these variables to the standard output
+echo "\n first come $name1, followed by $name2, and finally $name3 \n"
+
+#use the -p flag to read to enter input on the same line as the meesage printed by read
+read -p "enter input" variable
+
+#use -s flag for silent mode to take in sensitive info like passwords
+
+read -sp "password: " password
+
+#read input and place each word into an array var with -a option to read
+
+read -a array_name
+
+#prints each element with either "${array[@]}" or "${array[*]}"
+#print number of elements in an array with "${#array[@]}"
+
+#read without a variable automatically stores input into a builtin called REPLY
+read
+echo "$REPLY"
+
+
+
