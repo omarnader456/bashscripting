@@ -1,0 +1,55 @@
+
+#lesson1
+
+cat /etc/shells
+#displays the shells that the operating system supports
+
+#/bin/sh bourne shell
+#/bin/bash bourne again shell the standard gnu shell
+
+which bash
+#where bash is located
+
+cd <dirlabname>
+#got to this directory
+ls -la 
+#displays files including hidden ones in the working directory
+
+touch file.sh
+#create a bash script
+
+#touch gives only read and write permission
+chmod +x file.sh
+#gives execute permission
+#execute file with :
+./file.sh
+#make sure first line is #! /bin/bash
+#helps interpreter interpret file as a bash script
+
+#Lesson 2
+
+#comments used to provide information about your code in your script but are not executed commands
+#place a hash (#) where you define a comment can begin the line or proceed a command on a line (commands cant be 
+#hashed or they will become comments)
+
+#variables are containers that store data inside them
+#unix system has two types of variables: system and user variables
+#system vars are defined and maintied by the os; defined usually in capital cases
+#user vars are created and mainianed by the user; can be upper or lower case
+#$var expands the variable to the value stored in it
+
+echo $BASH 
+#BASH is a system var defining where bash is
+echo $BASH_VERSION 
+#BAsh version (system var)
+echo $HOME
+#home dir
+echo $PWD
+#current dir
+
+name=somebody
+echo someone is $name
+#prints echo string with expanded variable of user defined variable called name
+#var names cant start wih a number 
+val=10
+echo $val
